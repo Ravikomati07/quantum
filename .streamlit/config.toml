@@ -1,0 +1,8 @@
+[theme]
+base="dark"
+
+primaryColor="#00FFCC"        # Neon cyan
+backgroundColor="#0B0F19"     # Deep cyber dark
+secondaryBackgroundColor="#111827"
+textColor="#E5E7EB"
+font="monospace"
