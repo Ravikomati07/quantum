@@ -1,8 +1,39 @@
+# ==========================
+# Malware Samples
+# ==========================
+datasets/
+uploads/
+sample.exe
+sample.txt
+
+# ==========================
+# Trained Models
+# ==========================
+models/
+*.pkl
+*.joblib
+*.onnx
+
+# ==========================
+# Sandbox
+# ==========================
+sandbox_workspace/
+
+# ==========================
+# EMBER Feature Dumps
+# ==========================
+data/ember/
+
+# ==========================
+# Python
+# ==========================
 venv/
 __pycache__/
 *.pyc
-*.log
-.env
-*.json
-*.pkl
-.DS_Store
+
+# ==========================
+# VS Code
+# ==========================
+.vscode/
+ml/universal_dataset.csv
+quantum/references/benign/
