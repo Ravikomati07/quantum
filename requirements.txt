@@ -1,0 +1,67 @@
+# Core
+numpy
+pandas
+scikit-learn
+scipy
+joblib
+tqdm
+
+# Quantum
+qiskit
+qiskit-aer
+qiskit-ibm-runtime
+
+# PE / Binary Analysis
+pefile
+lief
+capstone
+
+# File Analysis
+python-magic
+python-magic-bin; platform_system=="Windows"
+
+# Documents
+PyPDF2
+pdfplumber
+python-docx
+openpyxl
+python-pptx
+oletools
+
+# Images
+Pillow
+opencv-python
+
+# Archives
+py7zr
+rarfile
+
+# APK Analysis
+androguard
+
+# Utilities
+requests
+psutil
+python-dotenv
+
+# UI
+streamlit
+streamlit-option-menu
+
+# Visualization
+matplotlib
+
+# Malware Dataset
+ember
+
+# Hashing / Crypto
+cryptography
+
+# Development
+ipython
+jupyter
+
+# python -m venv venv
+# venv\Scripts\activate
+# python -m pip install --upgrade pip
+# pip install -r requirements.txt
